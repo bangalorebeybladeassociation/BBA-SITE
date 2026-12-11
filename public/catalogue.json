@@ -1,7 +1,7 @@
 {
   "source": "https://beyblade.phstudy.org/",
-  "syncedAt": "2026-11-14T02:21:03.857Z",
-  "hash": "a76c57979899b4ae",
+  "syncedAt": "2026-12-11T11:36:18.980Z",
+  "hash": "6627f3e2fc5a9f77",
   "items": [
     {
       "id": "BXH27",
@@ -1237,6 +1237,12 @@
       "id": "SR-PRD-910381-00",
       "name": "BX-01 Sword Dran 3-60F",
       "image": "catalogue-images/910381_00.webp",
+      "itemType": "Beyblade"
+    },
+    {
+      "id": "HB-G4706-01",
+      "name": "G4706 Lightning Hunters Multipack",
+      "image": "catalogue-images/G4706_00.webp",
       "itemType": "Beyblade"
     },
     {
