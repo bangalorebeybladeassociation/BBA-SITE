@@ -1,7 +1,7 @@
 {
   "source": "https://beyblade.phstudy.org/",
-  "syncedAt": "2026-12-11T11:36:18.980Z",
-  "hash": "6627f3e2fc5a9f77",
+  "syncedAt": "2026-12-13T09:40:04.508Z",
+  "hash": "d26908c9c05d08d9",
   "items": [
     {
       "id": "BXH27",
@@ -30,7 +30,7 @@
     {
       "id": "SR-PRD-990012-00",
       "name": "CX-00 Blitz Bahamut BK 1-50I Metallic Coat: Black",
-      "image": "catalogue-images/990012_01.webp",
+      "image": "catalogue-images/990012_00.webp",
       "itemType": "Beyblade"
     },
     {
@@ -1240,6 +1240,12 @@
       "itemType": "Beyblade"
     },
     {
+      "id": "G4701",
+      "name": "G4701 Chaos Clash Beystadium",
+      "image": "catalogue-images/G4701_00.webp",
+      "itemType": "Beyblade"
+    },
+    {
       "id": "HB-G4706-01",
       "name": "G4706 Lightning Hunters Multipack",
       "image": "catalogue-images/G4706_00.webp",
@@ -2143,6 +2149,12 @@
       "id": "SR-PRD-910589-00",
       "name": "BX-07 Start Dash Set",
       "image": "catalogue-images/910589_stadium_01.webp",
+      "itemType": "Stadium"
+    },
+    {
+      "id": "G4701",
+      "name": "G4701 Chaos Clash Beystadium",
+      "image": "catalogue-images/G4701_02.webp",
       "itemType": "Stadium"
     },
     {
