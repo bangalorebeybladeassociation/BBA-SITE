@@ -1,7 +1,7 @@
 {
   "source": "https://beyblade.phstudy.org/",
-  "syncedAt": "2026-12-13T09:40:04.508Z",
-  "hash": "d26908c9c05d08d9",
+  "syncedAt": "2026-12-15T16:03:42.035Z",
+  "hash": "60713a88b058cc25",
   "items": [
     {
       "id": "BXH27",
@@ -31,6 +31,24 @@
       "id": "SR-PRD-990012-00",
       "name": "CX-00 Blitz Bahamut BK 1-50I Metallic Coat: Black",
       "image": "catalogue-images/990012_00.webp",
+      "itemType": "Beyblade"
+    },
+    {
+      "id": "BXG84",
+      "name": "BX-00 String Launcher White × Gold",
+      "image": "catalogue-images/927372_launcher_01.webp",
+      "itemType": "Beyblade"
+    },
+    {
+      "id": "SR-PRD-990014-00",
+      "name": "UX-00 Meteoroid Dragoon 3-70J Metallic Coat: Orange",
+      "image": "catalogue-images/990014_01.webp",
+      "itemType": "Beyblade"
+    },
+    {
+      "id": "SR-PRD-990013-00",
+      "name": "BX-00 Glare Cyclops 7-55FB Metallic Coat: Green",
+      "image": "catalogue-images/990013_01.webp",
       "itemType": "Beyblade"
     },
     {
