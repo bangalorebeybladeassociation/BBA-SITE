@@ -1,7 +1,7 @@
 {
   "source": "https://beyblade.phstudy.org/",
-  "syncedAt": "2026-12-15T16:03:42.035Z",
-  "hash": "60713a88b058cc25",
+  "syncedAt": "2026-12-23T02:10:57.253Z",
+  "hash": "bb8a386cf116d725",
   "items": [
     {
       "id": "BXH27",
@@ -40,15 +40,15 @@
       "itemType": "Beyblade"
     },
     {
-      "id": "SR-PRD-990014-00",
+      "id": "SR-PRD-049395-00",
       "name": "UX-00 Meteoroid Dragoon 3-70J Metallic Coat: Orange",
-      "image": "catalogue-images/990014_01.webp",
+      "image": "catalogue-images/049395_01.webp",
       "itemType": "Beyblade"
     },
     {
-      "id": "SR-PRD-990013-00",
+      "id": "SR-PRD-051886-00",
       "name": "BX-00 Glare Cyclops 7-55FB Metallic Coat: Green",
-      "image": "catalogue-images/990013_01.webp",
+      "image": "catalogue-images/051886_01.webp",
       "itemType": "Beyblade"
     },
     {
