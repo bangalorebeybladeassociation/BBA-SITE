@@ -1,7 +1,7 @@
 {
   "source": "https://beyblade.phstudy.org/",
-  "syncedAt": "2026-12-23T02:10:57.253Z",
-  "hash": "bb8a386cf116d725",
+  "syncedAt": "2026-12-24T02:28:36.665Z",
+  "hash": "b00682b3e4dd521a",
   "items": [
     {
       "id": "BXH27",
@@ -23,7 +23,7 @@
     },
     {
       "id": "SR-PRD-073741-00",
-      "name": "UX-22 Vanish Lucifer WW",
+      "name": "UX-22 Vanish Lucius WW",
       "image": "catalogue-images/073741_00.webp",
       "itemType": "Beyblade"
     },
@@ -325,6 +325,12 @@
       "id": "SR-PRD-305732-01",
       "name": "BX-00 Star Wars Obi-Wan Kenobi and General Grievous Multipack Set",
       "image": "catalogue-images/305732_00.webp",
+      "itemType": "Beyblade"
+    },
+    {
+      "id": "SR-PRD-990015-00",
+      "name": "BX-00 BBLD",
+      "image": "catalogue-images/990022_launcher_01.webp",
       "itemType": "Beyblade"
     },
     {
